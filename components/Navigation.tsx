@@ -2,7 +2,7 @@
 
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
-import { Shield, Map, AlertCircle, BookOpen, Users, Settings, Menu, X } from 'lucide-react';
+import { Shield, Map, AlertCircle, BookOpen, Users, Settings, Menu, X, Heart } from 'lucide-react';
 import { useState } from 'react';
 
 export default function Navigation() {
@@ -11,6 +11,7 @@ export default function Navigation() {
 
   const navItems = [
     { label: 'Dashboard', href: '/', icon: Shield },
+    { label: 'Missing Children', href: '/missing-children', icon: Heart },
     { label: 'Safe Routes', href: '/safe-routes', icon: Map },
     { label: 'Report Alert', href: '/report-alert', icon: AlertCircle },
     { label: 'Education', href: '/education', icon: BookOpen },
